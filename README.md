@@ -8,7 +8,7 @@ A Python physics simulation that visualizes the vibrational harmonics (standing 
 According to **String Theory**, fundamental particles (such as electrons, quarks, photons, and gravitons) are not point-like objects, but tiny, one-dimensional vibrating filaments of energy. 
 
 Just as different vibrational frequencies on a guitar string produce different musical notes, different vibrational harmonics ($n$) of a string correspond to different masses, charges, and quantum properties ($E = mc^2$) in our observable universe:
-* **Open Strings:** Endpoints are anchored to **D-branes** (Dirichlet boundary conditions), vibrating as standing sine waves ($y = \sin(nx)$) that correspond to matter particles and gauge bosons.
+* **Open Strings:** Endpoints are anchored to **D-branes** (Dirichlet boundary conditions), vibrating as standing sine waves that correspond to matter particles and gauge bosons.
 * **Closed Strings:** Form continuous, unbroken loops whose vibrational modes include spin-2 excitations corresponding to the **graviton** (gravity).
 
 ---
